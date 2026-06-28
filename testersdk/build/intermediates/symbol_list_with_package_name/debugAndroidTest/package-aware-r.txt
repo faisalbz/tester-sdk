@@ -1,3 +1,0 @@
-com.testerplatform.sdk.test
-id view_tree_lifecycle_owner
-string androidx_startup
