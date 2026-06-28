@@ -1,0 +1,36 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.testerplatform.sdk.test.testersdk-mergeDebugAndroidTestResources-7:/values/values.xml",
+            "map": [
+                {
+                    "source": "/Users/mac/.gradle/caches/transforms-3/c0811ff559e841342aebad900e726f1e/transformed/lifecycle-runtime-2.7.0/res/values/values.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "42",
+                        "endOffsets": "93"
+                    }
+                },
+                {
+                    "source": "/Users/mac/.gradle/caches/transforms-3/6ff610d5b5eece47f38e51599785a189/transformed/startup-runtime-1.1.1/res/values/values.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "82",
+                        "endOffsets": "133"
+                    },
+                    "to": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "98",
+                        "endColumns": "82",
+                        "endOffsets": "176"
+                    }
+                }
+            ]
+        }
+    ]
+}

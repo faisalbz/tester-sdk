@@ -1,0 +1,101 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.testerplatform.sdk.test" >
+4
+5    <uses-sdk
+5-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:5:5-74
+6        android:minSdkVersion="24"
+6-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:5:15-41
+7        android:targetSdkVersion="24" />
+7-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:5:42-71
+8
+9    <instrumentation
+9-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:11:5-15:77
+10        android:name="android.test.InstrumentationTestRunner"
+10-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:11:22-75
+11        android:functionalTest="false"
+11-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:14:22-52
+12        android:handleProfiling="false"
+12-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:13:22-53
+13        android:label="Tests for com.testerplatform.sdk.test"
+13-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:15:22-75
+14        android:targetPackage="com.testerplatform.sdk.test" />
+14-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:12:22-73
+15
+16    <uses-permission android:name="android.permission.INTERNET" />
+16-->[:testersdk] /Users/mac/Desktop/testersSDK/testersdk/build/intermediates/merged_manifest/debug/AndroidManifest.xml:7:5-67
+16-->[:testersdk] /Users/mac/Desktop/testersSDK/testersdk/build/intermediates/merged_manifest/debug/AndroidManifest.xml:7:22-64
+17    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+17-->[com.android.installreferrer:installreferrer:2.2] /Users/mac/.gradle/caches/transforms-3/ef8371acf985ce8df6b754ce77f3b126/transformed/installreferrer-2.2/AndroidManifest.xml:9:5-110
+17-->[com.android.installreferrer:installreferrer:2.2] /Users/mac/.gradle/caches/transforms-3/ef8371acf985ce8df6b754ce77f3b126/transformed/installreferrer-2.2/AndroidManifest.xml:9:22-107
+18
+19    <application
+19-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:7:5-9:19
+20        android:debuggable="true"
+21        android:extractNativeLibs="false" >
+22        <uses-library android:name="android.test.runner" />
+22-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:8:9-60
+22-->/Users/mac/Desktop/testersSDK/testersdk/build/intermediates/tmp/manifest/androidTest/debug/tempFile1ProcessTestManifest2510830821104429986.xml:8:23-57
+23
+24        <provider
+24-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/mac/.gradle/caches/transforms-3/01096349b0936ba7f741e909295c017b/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+25            android:name="androidx.startup.InitializationProvider"
+25-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/mac/.gradle/caches/transforms-3/01096349b0936ba7f741e909295c017b/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:25:13-67
+26            android:authorities="com.testerplatform.sdk.test.androidx-startup"
+26-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/mac/.gradle/caches/transforms-3/01096349b0936ba7f741e909295c017b/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:26:13-68
+27            android:exported="false" >
+27-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/mac/.gradle/caches/transforms-3/01096349b0936ba7f741e909295c017b/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:27:13-37
+28            <meta-data
+28-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/mac/.gradle/caches/transforms-3/01096349b0936ba7f741e909295c017b/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+29                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+29-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/mac/.gradle/caches/transforms-3/01096349b0936ba7f741e909295c017b/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+30                android:value="androidx.startup" />
+30-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/mac/.gradle/caches/transforms-3/01096349b0936ba7f741e909295c017b/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+31            <meta-data
+31-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+32                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+32-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+33                android:value="androidx.startup" />
+33-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+34        </provider>
+35
+36        <receiver
+36-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+37            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+37-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+38            android:directBootAware="false"
+38-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+39            android:enabled="true"
+39-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+40            android:exported="true"
+40-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+41            android:permission="android.permission.DUMP" >
+41-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+42            <intent-filter>
+42-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+43                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+43-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+43-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+44            </intent-filter>
+45            <intent-filter>
+45-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+46                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+46-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+46-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+47            </intent-filter>
+48            <intent-filter>
+48-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+49                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+49-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+49-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+50            </intent-filter>
+51            <intent-filter>
+51-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+52                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+52-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+52-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+53            </intent-filter>
+54        </receiver>
+55    </application>
+56
+57</manifest>

@@ -1,0 +1,13 @@
+com.testerplatform.sdk.testersdk-lifecycle-process-2.7.0-0 /Users/mac/.gradle/caches/transforms-3/01096349b0936ba7f741e909295c017b/transformed/lifecycle-process-2.7.0/res
+com.testerplatform.sdk.testersdk-profileinstaller-1.3.0-1 /Users/mac/.gradle/caches/transforms-3/4dbbd11a74d28bd64c37893cccf57482/transformed/profileinstaller-1.3.0/res
+com.testerplatform.sdk.testersdk-startup-runtime-1.1.1-2 /Users/mac/.gradle/caches/transforms-3/6ff610d5b5eece47f38e51599785a189/transformed/startup-runtime-1.1.1/res
+com.testerplatform.sdk.testersdk-lifecycle-runtime-2.7.0-3 /Users/mac/.gradle/caches/transforms-3/c0811ff559e841342aebad900e726f1e/transformed/lifecycle-runtime-2.7.0/res
+com.testerplatform.sdk.testersdk-core-runtime-2.2.0-4 /Users/mac/.gradle/caches/transforms-3/c420bb1138b5734b642235e867f979eb/transformed/core-runtime-2.2.0/res
+com.testerplatform.sdk.testersdk-security-crypto-1.1.0-alpha06-5 /Users/mac/.gradle/caches/transforms-3/e783a56e2120506ed8c64183ea8dad16/transformed/security-crypto-1.1.0-alpha06/res
+com.testerplatform.sdk.testersdk-pngs-6 /Users/mac/Desktop/testersSDK/testersdk/build/generated/res/pngs/release
+com.testerplatform.sdk.testersdk-resValues-7 /Users/mac/Desktop/testersSDK/testersdk/build/generated/res/resValues/release
+com.testerplatform.sdk.testersdk-mergeReleaseResources-8 /Users/mac/Desktop/testersSDK/testersdk/build/intermediates/incremental/release/mergeReleaseResources/merged.dir
+com.testerplatform.sdk.testersdk-mergeReleaseResources-9 /Users/mac/Desktop/testersSDK/testersdk/build/intermediates/incremental/release/mergeReleaseResources/stripped.dir
+com.testerplatform.sdk.testersdk-merged_res-10 /Users/mac/Desktop/testersSDK/testersdk/build/intermediates/merged_res/release
+com.testerplatform.sdk.testersdk-main-11 /Users/mac/Desktop/testersSDK/testersdk/src/main/res
+com.testerplatform.sdk.testersdk-release-12 /Users/mac/Desktop/testersSDK/testersdk/src/release/res
